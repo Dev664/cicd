@@ -29,7 +29,7 @@ instance Type : t2.medium Storage : Minimum: 20 GB
 
 Install Java 
 ```
-yum install java-17-amazon-corretto -y 
+yum install java-21-amazon-corretto -y 
 ```
 Install Jenkins 
 ```
